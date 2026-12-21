@@ -6,7 +6,7 @@ This project uses two years of transactions from a UK-based online gift retailer
 2. **Future spend (regression):** how much will a customer spend (£) in the next 6 months?
 3. **Segmentation (clustering):** what kinds of customers does the business have?
 
-The full analysis is in [`Final_Project.ipynb`](Final_Project.ipynb).
+
 
 ## Dataset
 
