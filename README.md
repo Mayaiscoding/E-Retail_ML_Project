@@ -104,7 +104,7 @@ Champions account for about 70% of the revenue in the following 6 months. The cl
    ```
 
 3. Download the dataset from Kaggle and place `online_retail_09_10.csv` and `online_retail_10_11.csv` in the same folder as the notebook.
-4. Run `jupyter notebook Final_Project.ipynb`.
+4. Run `jupyter notebook .ipynb`.
 
 ## Limitations
 
